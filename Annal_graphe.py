@@ -3,7 +3,6 @@ import matplotlib.pyplot as plt
 import random 
 import math
 import community as community_louvain
-import matplotlib.patches as mpatches
 from itertools import combinations
 
 
